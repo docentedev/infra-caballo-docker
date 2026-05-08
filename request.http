@@ -1,0 +1,14 @@
+@caballoHost = http://localhost:8080
+@jineteHost = http://localhost:8081
+
+### MS Caballo - Get caballo por ID
+GET {{caballoHost}}/caballos/1
+Accept: application/json
+
+### MS Jinete - Get todos los jinetes (sin caballo)
+GET {{jineteHost}}/jinetes
+Accept: application/json
+
+### MS Jinete - Get jinete por ID (incluye caballo desde ms-caballo)
+GET {{jineteHost}}/jinetes/1
+Accept: application/json
